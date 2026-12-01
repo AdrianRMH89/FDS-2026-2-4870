@@ -11,7 +11,7 @@ Apoyar a una empresa de marketing digital con un análisis de los videos en tend
 Sección 4870 · Grupo 1 · Equipo de Trabajo #1.
 
 ## Conjunto de datos
-- Fuente: Trending YouTube Video Statistics (Kaggle), archivo modificado para el curso.
+- Fuente: Trending YouTube Video Statistics, archivo modificado para el curso. Descarga: https://drive.google.com/file/d/1tM5qFHIW-8fsodvVUi2Tpz20LNL4Yo86/view
 - País: Canadá. Archivos: `data/CAvideos_cc50_202101.csv` (registros de tendencia) y `data/CA_category_id.json` (categorías).
 - Periodo observado: 14/11/2017 a 14/06/2018.
 - Tamaño: 40.881 registros (una fila = un video en una fecha de tendencia) y 24.427 videos únicos.
@@ -43,4 +43,4 @@ Los resultados describen solo Canadá entre noviembre de 2017 y junio de 2018, y
 ## Licencia
 - Código (notebook): MIT License.
 - Informe y presentación: Creative Commons Atribución 4.0 Internacional (CC BY 4.0).
-- Datos: sujetos a la licencia de la fuente original (Kaggle).
+- Datos: sujetos a los términos de uso del archivo entregado por el curso.
